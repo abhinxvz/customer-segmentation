@@ -156,7 +156,7 @@ This project is open source and available for educational and commercial use.
 
 **Abhinav Singh**
 - Email: abhinavsingh19604@gmail.com
-- GitHub: [@abhinavsingh19604](https://github.com/abhinavsingh19604)
+- GitHub: [@abhinxvz](https://github.com/abhinxvz)
 
 ## Contributing
 
